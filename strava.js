@@ -2,4 +2,4 @@
    Latest Strava activity: type + duration + start, nothing else.
    Rewritten on a schedule by .github/workflows/strava.yml.
    ================================================================ */
-var STRAVA = {"type": "Workout", "moving_s": 6327, "start": "2026-10-30T20:43:50Z"};
+var STRAVA = {"type": "WeightTraining", "moving_s": 4016, "start": "2026-11-05T03:32:59Z"};
