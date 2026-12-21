@@ -185,7 +185,21 @@
   }
   a:hover { text-decoration-color: currentColor; }
 
-  nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  /* The comic that stands where the intro used to. Capped at the photo column's
+     380px so it balances the photo beside it; width/height attributes on the tag
+     reserve its space before the file loads, so the links below don't jump. */
+  .comic {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 24px;
+  }
+
+  /* Same 380px cap as the comic above, so the links end at its edges instead of
+     spreading across the full text column. */
+  nav { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; max-width: 380px; }
   nav a {
     color: var(--dim);
     font-size: 12.7px;
@@ -271,17 +285,12 @@
        you write here is the site.
        ========================================================================== -->
 
-  <p>
-    i'm a rising freshman studying <strong>EE + CS</strong>
-    <strong>@</strong> <strong>Stanford University</strong>.
-  </p>
-
-  <hr>
+  <img class="comic" src="img/rain.jpg" width="828" height="1006"
+       alt="a four-panel comic: a boy carries a closed umbrella, feels the first drops, opens it, then sits in the upturned umbrella splashing as the rain pours down">
 
   <nav>
-    <a href="mailto:mallhw@stanford.edu">email</a>
-    <a href="https://github.com/Mallhw">github</a>
     <a href="https://www.linkedin.com/in/matthew-li-a49516258/">linkedin</a>
+    <a href="https://github.com/Mallhw">github</a>
   </nav>
 
   </div><!-- /.col-text -->
